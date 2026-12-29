@@ -2,6 +2,8 @@
 
 ### AI/ML Engineer | Generative AI | RAG | Agentic AI | ML Systems
 
+🌐 **Portfolio:** [KSG — The Awakening System](https://ksg-portfolio-nu.vercel.app)
+
 I build production-oriented AI systems focused on **RAG, agentic workflows, NLP, predictive machine learning, LLM evaluation, and AI infrastructure**.
 
 My recent work includes multi-document GraphRAG, evidence-grounded AI assistants, predictive maintenance systems, semantic retrieval, and cloud-based AI workflows using Python, LangGraph, PyTorch, FastAPI, Docker, and AWS.
